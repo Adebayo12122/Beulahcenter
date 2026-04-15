@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Signup Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-5 bg-[#061a2c] min-h-screen flex items-center justify-center flex-col gap-5">
+
+  <div class="flex flex-row items-center gap-2">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQApU1W4AukdeecItSYUAnaupxpTxdmevCRPg&s"
+     alt="image" class="h-10 w-10">
+     <p class="text-white text-lg font-bold">Welcome to Paystack</p>
+</div>
+    <!-- Form Container -->
+  <div class="bg-white w-full max-w-md rounded-lg shadow-lg p-6">
+
+    <!-- Header -->
+    <h2 class="text-center text-gray-600 text-sm tracking-widest mb-6">
+      CREATE YOUR ACCOUNT
+    </h2>
+
+    <!-- Country -->
+    <div class="mb-4">
+      <div class="flex justify-between text-sm mb-1">
+        <label class="text-gray-600">Country</label>
+        <a href="#" class="text-blue-600 text-xs">Other countries</a>
+      </div>
+      <select class="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <option>Nigeria</option>
+        <option> Ghana </option>
+        <option> South Africa </option>
+        <option> Kenya </option>
+        <option> Other </option>
+      </select>
+    </div>
+
+    <!-- Business Name -->
+    <div class="mb-4">
+      <label class="block text-sm text-gray-600 mb-1">Business name</label>
+      <input type="text" class="w-full border rounded px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"/>
+      <p class="text-red-500 text-xs mt-1">Business name is required</p>
+    </div>
+
+    <!-- First Name -->
+    <div class="mb-4">
+      <label class="block text-sm text-gray-600 mb-1">First name</label>
+      <input type="text" class="w-full border rounded px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"/>
+    </div>
+
+    <!-- Last Name -->
+    <div class="mb-4">
+      <label class="block text-sm text-gray-600 mb-1">Last name</label>
+      <input type="text" class="w-full border rounded px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"/>
+    </div>
+
+    <!-- Email -->
+    <div class="mb-4">
+      <label class="block text-sm text-gray-600 mb-1">Email address</label>
+      <input type="email" class="w-full border rounded px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"/>
+    </div>
+
+    <!-- Phone Number -->
+    <div class="mb-4">
+      <label class="block text-sm text-gray-600 mb-1">Phone number</label>
+      <div class="flex">
+        <select class="border rounded-l px-2 py-2 text-sm focus:outline-none">
+          <option>+234</option>
+          <option>+233</option>
+          <option>+27</option>
+          <option>+254</option>
+          <option>+1</option>
+        </select>
+        <input type="text" class="w-full border-t border-b border-r rounded-r px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"/>
+      </div>
+    </div>
+
+    <!-- Password -->
+    <div class="mb-4">
+      <label class="block text-sm text-gray-600 mb-1">Password</label>
+      <div class="relative">
+        <input type="password" class="w-full border rounded px-3 py-2 text-sm focus:ring-2 focus:ring-blue-500 focus:outline-none"/>
+        <span class="absolute right-3 top-2.5 text-gray-400 cursor-pointer">
+        </span>
+      </div>
+    </div>
+
+   
+
+<!-- Business Type -->
+<div class="mb-5">
+  <p class="text-sm text-gray-700 mb-3 font-medium">
+    What type of business do you own?
+  </p>
+
+  <!-- Starter -->
+  <label class="flex items-start gap-3 mb-3 cursor-pointer">
+    <input type="radio" name="business" class="mt-1 accent-blue-600" />
+    <div>
+      <p class="text-sm font-medium text-gray-800">Starter Business</p>
+      <p class="text-xs text-gray-500 leading-relaxed">
+        I'm testing my ideas with real customers, and preparing to register my company
+      </p>
+    </div>
+  </label>
+
+  <!-- Registered -->
+  <label class="flex items-start gap-3 cursor-pointer">
+    <input type="radio" name="business" class="mt-1 accent-blue-600" />
+    <div>
+      <p class="text-sm font-medium text-gray-800">Registered Business</p>
+      <p class="text-xs text-gray-500 leading-relaxed">
+        My business has the approval, documentation, and licences required to operate legally
+      </p>
+    </div>
+  </label>
+</div>
+
+<!-- Developer Question -->
+<div class="mb-5">
+  <p class="text-sm text-gray-700 mb-2 font-medium">
+    Are you a software developer?
+  </p>
+
+  <div class="flex items-center gap-5 text-sm">
+    <label class="flex items-center gap-2 cursor-pointer">
+      <input type="radio" name="developer" class="accent-blue-600"/>
+      Yes, I am
+    </label>
+
+    <label class="flex items-center gap-2 cursor-pointer">
+      <input type="radio" name="developer" class="accent-blue-600"/>
+      No, I'm not
+    </label>
+  </div>
+</div>
+
+<!-- Button -->
+<button class="w-full bg-green-500 hover:bg-green-600 text-white font-medium py-3 rounded-md transition duration-200">
+  Create my account 
+</button>
+
+<!-- Terms -->
+<p class="text-xs text-gray-500 mt-4 leading-relaxed">
+  By clicking the “Create your account” button, you agree to Paystack’s
+  <a href="#" class="text-blue-600 hover:underline">
+    terms of acceptable use
+  </a>
+  and
+  <a href="#" class="text-blue-600 hover:underline">
+    Data Processing Agreement
+  </a>.
+</p>
+
+<p class="text-xs text-gray-500 mt-3 leading-relaxed">
+  To learn more about how Paystack collects, uses and discloses your personal data,
+  please read our
+  <a href="#" class="text-blue-600 hover:underline">
+    privacy policy
+  </a>.
+</p>
+
+  </div>
+
+</body>
+</html>
